@@ -130,7 +130,6 @@ keyword-file-indexing-system/
     examples/
         sample.in
     .gitignore
-    LICENSE
     Makefile
     README.md
 ```
@@ -163,10 +162,6 @@ A lookup walks the trie one letter at a time, so its cost depends on the length 
 make test     # runs every case in tests/input and compares with tests/expected
 ```
 
-## License
-
-This project is released under the MIT License. See the LICENSE file.
-
 ## Author
 
 Written by [Egor Chimacovschi](https://github.com/egorchimacovschi).
@@ -174,4 +169,5 @@ Written by [Egor Chimacovschi](https://github.com/egorchimacovschi).
 ## Repository Details
 
 Description: Keyword-based file indexing system in C, built from scratch with a linked list, trie and max-heap. Supports word search, prefix search and TOP-K ranking.
+
 Topics: c, data-structures, trie, heap, priority-queue, linked-list, indexing, search, makefile, command-line
