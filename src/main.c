@@ -5,7 +5,10 @@
  * Results go to stdout when no output file is given.
  */
 
-#include "functions.h"
+#include <stdio.h>
+#include "list.h"
+#include "trie.h"
+#include "commands.h"
 
 int main(int argc, char *argv[])
 {
