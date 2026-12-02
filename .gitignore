@@ -1,0 +1,12 @@
+# Compiled binary
+keyword_index
+
+# Object files
+*.o
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
